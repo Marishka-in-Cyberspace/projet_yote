@@ -49,7 +49,7 @@ public class Case extends JButton implements ActionListener {
     	   if(p.getCouleur() == CouleurPion.blanc) {
     		   fichier = "Icones/zebre.png";
     	   } else {
-    		   fichier = "Icones/guepard.png"
+    		   fichier = "Icones/guepard.png";
     	   }
     	   
        }
